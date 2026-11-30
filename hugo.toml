@@ -46,7 +46,7 @@ title = "Hongliang Lu - Homepage"
   
   [[menu.main]]
     identifier = "misc"
-    name = "Honors & More"
+    name = "Misc"
     url = "#misc"
     weight = 5
 
