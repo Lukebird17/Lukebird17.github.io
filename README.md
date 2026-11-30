@@ -114,12 +114,8 @@ Edit `hugo.toml`:
 
 ### 3. Content
 
-Edit `content/_index.md` to update:
-- About Me
-- Publications
-- Research Experience
-- Education
-- Awards & Services
+- Edit `content/_index.md` to update the bio and the homepage's last-updated date.
+- Edit `layouts/index.html` to update news, publications, experience, education, and honors.
 
 ### 4. Navigation Menu
 
@@ -298,7 +294,7 @@ personal-homepage/
 ## 💡 Customization Tips
 
 ### Add New Section
-1. Update `content/_index.md`
+1. Add the section in `layouts/index.html`
 2. Add navigation link in `hugo.toml`
 3. Style in `layouts/index.html` if needed
 

@@ -1,10 +1,10 @@
-baseURL = "https://Lukebird17.github.io/"
+baseURL = "https://lukebird17.github.io/"
 languageCode = "en-us"
 title = "Hongliang Lu - Homepage"
 
 [params]
   author = "Hongliang Lu"
-  description = "Hongliang Lu's Homepage"
+  description = "Hongliang Lu, an AI undergraduate at Shanghai Jiao Tong University working on visual generation, multimodal understanding, and efficient inference."
   avatar = "/img/avatar.jpg"
   email = "leonsny2017@gmail.com"
   email_sjtu = "leon_lhl@sjtu.edu.cn"
@@ -44,17 +44,11 @@ title = "Hongliang Lu - Homepage"
     url = "#education"
     weight = 4
   
-  # [[menu.main]]
-  #   identifier = "services"
-  #   name = "Services"
-  #   url = "#services"
-  #   weight = 5
-  
   [[menu.main]]
     identifier = "misc"
-    name = "Misc"
+    name = "Honors & More"
     url = "#misc"
-    weight = 6
+    weight = 5
 
 [markup]
   [markup.goldmark.renderer]
