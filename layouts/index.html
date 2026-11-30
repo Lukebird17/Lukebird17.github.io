@@ -531,9 +531,29 @@
         
         /* Experience/Education Items */
         .timeline-item {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) auto;
+            align-items: center;
+            gap: clamp(0.75rem, 3vw, 2rem);
             margin-bottom: 1.3rem;
             padding-bottom: 1.3rem;
-            border-bottom: 1px solid #f0f0f0;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .timeline-logo {
+            display: block;
+            width: 80px;
+            height: 80px;
+            padding: 8px;
+            object-fit: contain;
+            background: #fff;
+            border: 1px solid var(--border-color);
+            border-radius: 10px;
+        }
+
+        .timeline-logo.creativefitting-logo {
+            padding: 3px;
+            background: #14131a;
         }
         
         .timeline-item:last-child {
@@ -689,6 +709,11 @@
             .timeline-item {
                 margin-bottom: 1.5rem;
                 padding-bottom: 1.5rem;
+            }
+
+            .timeline-logo {
+                width: 64px;
+                height: 64px;
             }
             
             .publication-card {
@@ -847,27 +872,39 @@
                 <h2>💼 Research &amp; Industry Experience</h2>
 
                 <div class="timeline-item">
-                    <div class="date">Aug. – Oct. 2026</div>
-                    <div class="position">Visualization Engineering Intern · CreativeFitting</div>
-                    <p class="details">Built a React and Three.js workbench for 3D previsualization. It let users stage actors, set cameras, and check framing before video generation.</p>
+                    <div>
+                        <div class="date">Aug. – Oct. 2026</div>
+                        <div class="position">Visualization Engineering Intern · CreativeFitting</div>
+                        <p class="details">Built a React and Three.js workbench for 3D previsualization. It let users stage actors, set cameras, and check framing before video generation.</p>
+                    </div>
+                    <img class="timeline-logo creativefitting-logo" src="{{ "img/logos/creativefitting.png" | relURL }}" alt="" width="80" height="80" loading="lazy">
                 </div>
 
                 <div class="timeline-item">
-                    <div class="date">Apr. – Aug. 2026</div>
-                    <div class="position">Research Intern · UMass Amherst</div>
-                    <p class="details">Worked with <a href="https://www.cics.umass.edu/about/directory/chuang-gan">Prof. Chuang Gan</a> in the Embodied AGI Lab. Built training and evaluation pipelines for Action Images and ran controlled experiments on how video policies use robot-state inputs.</p>
+                    <div>
+                        <div class="date">Apr. – Aug. 2026</div>
+                        <div class="position">Research Intern · UMass Amherst</div>
+                        <p class="details">Worked with <a href="https://www.cics.umass.edu/about/directory/chuang-gan">Prof. Chuang Gan</a> in the Embodied AGI Lab. Built training and evaluation pipelines for Action Images and ran controlled experiments on how video policies use robot-state inputs.</p>
+                    </div>
+                    <img class="timeline-logo" src="{{ "img/logos/umass-amherst.png" | relURL }}" alt="" width="80" height="80" loading="lazy">
                 </div>
 
                 <div class="timeline-item">
-                    <div class="date">Nov. 2025 – Feb. 2026</div>
-                    <div class="position">Research Intern · Yulun Zhang Research Group, SJTU</div>
-                    <p class="details">Worked with <a href="https://yulunzhang.com/">Prof. Yulun Zhang</a> on low-bit image super-resolution in <a href="#qdit4sr">Q-DiT4SR</a> and faster image and video generation in <a href="#tacache">TACache</a>.</p>
+                    <div>
+                        <div class="date">Nov. 2025 – Feb. 2026</div>
+                        <div class="position">Research Intern · Yulun Zhang Research Group, SJTU</div>
+                        <p class="details">Worked with <a href="https://yulunzhang.com/">Prof. Yulun Zhang</a> on low-bit image super-resolution in <a href="#qdit4sr">Q-DiT4SR</a> and faster image and video generation in <a href="#tacache">TACache</a>.</p>
+                    </div>
+                    <img class="timeline-logo" src="{{ "img/logos/sjtu.png" | relURL }}" alt="" width="80" height="80" loading="lazy">
                 </div>
 
                 <div class="timeline-item">
-                    <div class="date">Sep. 2024 – Dec. 2025</div>
-                    <div class="position">Research Intern · SJTU MVIG-RHOS Lab</div>
-                    <p class="details">Worked with <a href="https://dirtyharrylyl.github.io/">Prof. Yong-Lu Li</a>. Adapted HIL-SERL for human-in-the-loop learning on a Flexiv robot and contributed to task design and data collection for <a href="#gm100">GM-100</a>.</p>
+                    <div>
+                        <div class="date">Sep. 2024 – Dec. 2025</div>
+                        <div class="position">Research Intern · SJTU MVIG-RHOS Lab</div>
+                        <p class="details">Worked with <a href="https://dirtyharrylyl.github.io/">Prof. Yong-Lu Li</a>. Adapted HIL-SERL for human-in-the-loop learning on a Flexiv robot and contributed to task design and data collection for <a href="#gm100">GM-100</a>.</p>
+                    </div>
+                    <img class="timeline-logo" src="{{ "img/logos/mvig-rhos.png" | relURL }}" alt="" width="80" height="80" loading="lazy">
                 </div>
             </section>
 
@@ -875,30 +912,18 @@
                 <h2>🎓 Education</h2>
 
                 <div class="timeline-item">
-                    <div class="date">Sep. 2023 – Jun. 2027 (expected)</div>
-                    <div class="position">B.Eng. in Artificial Intelligence</div>
-                    <div class="organization"><a href="https://en.sjtu.edu.cn/">Shanghai Jiao Tong University</a></div>
-                    <p class="details"><strong>Major</strong> 4.15/4.3 GPA · Rank 1/97</p>
+                    <div>
+                        <div class="date">Sep. 2023 – Jun. 2027 (expected)</div>
+                        <div class="position">B.Eng. in Artificial Intelligence</div>
+                        <div class="organization"><a href="https://en.sjtu.edu.cn/">Shanghai Jiao Tong University</a></div>
+                        <p class="details"><strong>Major</strong> 4.15/4.3 GPA · Rank 1/97</p>
+                    </div>
+                    <img class="timeline-logo" src="{{ "img/logos/sjtu.png" | relURL }}" alt="" width="80" height="80" loading="lazy">
                 </div>
             </section>
 
             <section id="misc">
                 <h2>🎨 Miscellaneous</h2>
-
-                <h3>Technical Skills</h3>
-                <ul>
-                    <li><strong>Programming Languages:</strong> Python, C++</li>
-                    <li><strong>ML/DL Frameworks:</strong> PyTorch, OpenPI, LeRobot</li>
-                    <li><strong>Robotics:</strong> ROS, Flexiv, Aloha, Xtrainer robot arms, IsaacSim, Mujoco</li>
-                    <li><strong>Tools &amp; Technologies:</strong> Linux, Docker, Git, Weights &amp; Biases</li>
-                </ul>
-
-                <h3>Languages</h3>
-                <ul>
-                    <li><strong>Mandarin</strong> (Native), <strong>English</strong> (Fluent)</li>
-                    <li><strong>GRE:</strong> Total 330 (Verbal 160, Quantitative 170), Analytical Writing 3.5</li>
-                    <li><strong>TOEFL:</strong> Total 113 (Reading 30, Listening 30, Speaking 24, Writing 29)</li>
-                </ul>
 
                 <h3>Awards &amp; Honors</h3>
                 <ul>
